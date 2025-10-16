@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Nina.</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="script.js"></script>
+  <link rel="stylesheet" href="style.css">
+ 
+</head>
+<body class="font-poppins bg-gradient-to-br from-sky-50 to-blue-100 text-gray-800">
+
+  <!-- 🔸 Navbar -->
+  <nav class="sticky top-0 z-50 bg-rose-300/90 backdrop-blur-sm shadow-md">
+    <div class="max-w-6xl mx-auto flex justify-between items-center p-3">
+      <h1 class="text-2xl font-bold text-gray-700 tracking-wide">WebsiteNina.</h1>
+      <div class="flex gap-3">
+        <a href="#mengenal" class="bg-white px-4 py-2 rounded-lg font-semibold text-gray-700 hover:bg-rose-100 hover:text-rose-600 transition">Apa itu??</a>
+        <a href="#tata-cara" class="bg-white px-4 py-2 rounded-lg font-semibold text-gray-700 hover:bg-rose-100 hover:text-rose-600 transition">Cara Membuat Website</a>
+        <a href="#kesan-pesan" class="bg-white px-4 py-2 rounded-lg font-semibold text-gray-700 hover:bg-rose-100 hover:text-rose-600 transition">Pesan & Kesan</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 🔸 Profil -->
+  <section class="max-w-5xl mx-auto mt-10 flex flex-col items-center text-center">
+    <img src="foto almet2.jpg" alt="Foto" class="profile-photo">
+    <div class="space-y-1 text-gray-700">
+      <p><b>Nama:</b> Badzlina Atika Salsabila</p>
+      <p><b>NIM:</b> 241401113</p>
+      <p><b>KOM:</b> B 24</p>
+      <p><b>Perkenalan:</b> Halo semua, aku Badzlina Atika Salsabila biasa dipanngi Nina. Mahasiswa Ilmu Komputer USU.</p>
+      <p>Hobi ku nonton film dan memasak</p>
+    </div>
+    <h2 class="motto text-rose-500 italic mt-6 text-lg border-r-2 border-rose-400 pr-2 whitespace-nowrap overflow-hidden">
+      "Sesungguhnya Allah tidak menyukai orang yang berkhianat."
+      <p>Qs. Al-Anfal:58</p>
+    </h2>
+  </section>
+
+  <!-- 🔸 Jadwal -->
+  <section id="jadwal" class="max-w-6xl mx-auto bg-white shadow-lg rounded-xl mt-16 p-6">
+    <h2 class="text-center text-2xl font-bold text-rose-500 mb-4">Jadwal Perkuliahan</h2>
+    <div class="overflow-x-auto">
+      <table class="w-full border-collapse text-sm">
+        <thead class="bg-rose-400 text-white">
+          <tr>
+            <th class="p-2 border">Hari</th>
+            <th class="p-2 border">Mata Kuliah</th>
+            <th class="p-2 border">Jam</th>
+            <th class="p-2 border">Ruangan</th>
+            <th class="p-2 border">Dosen</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="bg-rose-50">
+            <td class="border p-2">Senin</td>
+            <td class="border p-2">Retorika</td>
+            <td class="border p-2">10.30–12.10</td>
+            <td class="border p-2">A.102</td>
+            <td class="border p-2">Pak Parlaungan Ritonga M.Hum</td>
+          </tr>
+          <tr>
+            <td class="border p-2" rowspan="2">Selasa</td>
+            <td class="border p-2">IELTS Preparation</td>
+            <td class="border p-2">08.50–10.30</td>
+            <td class="border p-2">D.101</td>
+            <td class="border p-2">Pak Yulianus Harefa, M.Ed TESOL</td>
+          </tr>
+          <tr>
+            <td class="border p-2">Lab Basis Data</td>
+            <td class="border p-2">13.00–14.40</td>
+            <td class="border p-2">Lab 1</td>
+            <td class="border p-2">kak Diva Syakira</td>
+          </tr>
+          <tr class="bg-rose-50">
+            <td class="border p-2" rowspan="2">Rabu</td>
+            <td class="border p-2">Basis Data</td>
+            <td class="border p-2">10.30–13.00</td>
+            <td class="border p-2">D.106</td>
+            <td class="border p-2">Ibu Insidini Fawwaz & Ibu Anandhini Nababan</td>
+          </tr>
+          <tr class="bg-rose-50">
+            <td class="border p-2">Wirausaha Digital</td>
+            <td class="border p-2">13.50–15.30</td>
+            <td class="border p-2">D.101</td>
+            <td class="border p-2">Ibu Henny Harumy & Pak Fauzan Nurahmadi</td>
+          </tr>
+          <tr class="border p-2">
+            <td class="border p-2" rowspan="3">Kamis</td>
+            <td class="border p-2">Struktur Data</td>
+            <td class="border p-2">08.00-10.30</td>
+            <td class="border p-2">D.105</td>
+            <td class="border p-2">Ibu Anandhini Nababan & Ibu Insidini Fawwaz</td>
+          </tr>
+          <tr class="border p-2">
+            <td class="border p-2">Pemrograman Web</td>
+            <td class="border p-2">10.30–13.00</td>
+            <td class="border p-2">C.101</td>
+            <td class="border p-2">Ibu Dr. Dewi Sartika Br Ginting S.Kom., M.Kom & Ibu Nurrahmadayeni M.Kom</td>
+          </tr>
+          <tr class="border p-2">
+            <td class="border p-2">Kecerdasan Buatan</td>
+            <td class="border p-2">13.00-15.30</td>
+            <td class="border p-2">D.101</td>
+            <td class="border p-2">Ibu Dr. Amalia S.T., M.T & Pak Prof. Drs. Poltak Sihombing M.Kom., Ph.D</td>
+          </tr>
+          <tr class="bg-rose-50">
+            <td class="border p-2" rowspan="3">Jumat</td>
+            <td class="border p-2">Etika Profesi</td>
+            <td class="border p-2">14.00-15.30</td>
+            <td class="border p-2">E.101</td>
+            <td class="border p-2">Ibu Dr. Ir. Elviawaty M Zamzami S.T., M.T., M.M., IPU & Dr. Eng Ade Candra S.T., M.Kom.</td>
+          </tr>
+          <tr class="bg-rose-50">
+            <td class="border p-2">Lab Pemrograman Web</td>
+            <td class="border p-2">08.00–09.40</td>
+            <td class="border p-2">Lab 1</td>
+            <td class="border p-2">Bang Rizky Berutu</td>
+          </tr>
+          <tr class="bg-rose-50">
+            <td class="border p-2">Lab Struktur Data</td>
+            <td class="border p-2">10.30-11.10</td>
+            <td class="border p-2">Lab 1</td>
+            <td class="border p-2">Bang Harry Hamara</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 🔸 Foto kegiatan -->
+  <section id="activitiesandhobies" class="max-w-6xl mx-auto mt-10">
+    <h2 class="text-center text-2xl font-bold text-rose-500 mb-4">Activities and Hobies </h2>
+    <div class="flex justify-center gap-6 flex-wrap">
+      <div class="flex justify-center gap-6 flex-wrap">
+        <div class="text-center">
+        <img src="mihumihu.jpg" alt="mihumihu" class="activity-img img1">
+        <p class="text-center text-xl font-poppins">StartUp MihuMihu</p>
+        </div>
+      </div>
+      <div class="text-center">
+        <img src="konsumsi.jpg" alt="baking" class="activity-img img5">
+        <p class="text-center text-xl font-poppins">Konsumsi CSA 23</p>
+      </div>
+      <div class="text-center">
+        <img src="badminton.jpg" alt="baking" class="activity-img img3">
+        <p class="text-center text-xl font-poppins">Badminton with Healthy</p>
+      </div>
+      <div class="text-center">
+        <img src="pkkmb.jpg" alt="baking" class="activity-img img4">
+        <p class="text-center text-xl font-poppins">kambing PKKMB</p>
+      </div>
+      <div class="text-center">
+        <img src="bananacake.jpg" alt="baking" class="activity-img img2">
+        <p class="text-center text-xl font-poppins">Make Banana Cake</p>
+      </div>
+      <div class="text-center">
+        <img src="pmb.jpg" alt="baking" class="activity-img img6">
+        <p class="text-center text-xl font-poppins">Acara PMB 2025</p>
+      </div>
+      <div class="text-center">
+        <img src="porseni.jpg" alt="baking" class="activity-img img7">
+        <p class="text-center text-xl font-poppins">Konsumsi Poerseni 17</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔸 Mengenal HTML, CSS, JS, Tailwind -->
+  <section id="mengenal" class="max-w-5xl mx-auto bg-white rounded-xl shadow-md mt-14 p-6 leading-relaxed">
+    <h2 class="text-2xl font-bold text-rose-500 mb-3">Mengenal HTML, CSS, JavaScript & Tailwind</h2>
+    <div class="flex items-center gap-4">
+      <img src="html.png" alt="HTML" class="logo">
+      <p><b>HTML</b> adalah bahasa dasar untuk membuat struktur halaman web.
+      HTML bisa menentukan elemen-elemen seperti judul, paragraf, gambar, tabel, dan masih banyak lagi yang dapat dibuat melalui HTML</p>
+    </div>
+    <div class="tech-item">
+      <img src="css.png" alt="CSS" class="logo">
+      <p><b>CSS</b> digunakan untuk mengatur, mempercantik tampilan dan tata letak dari HTML.</p>
+    </div>
+    <div class="flex items-center gap-4">
+      <img src="js.png" alt="JavaScript" class="logo">
+      <p><b>JavaScript</b> untuk membuat website menjadi interaktif dengan menambahkan animasi dan tombol yg bisa diklik.</p>
+    </div>
+    <div class="flex items-center gap-4">
+    <img src="tailwind.png" alt="Tailwind" class="logo">
+      <p><b>Tailwind CSS</b> memudahkan membuat desain modern tanpa menulis CSS panjang.</p>
+    </div>
+  </div>
+
+  </section>
+
+  <!-- 🔸 Cara membuat website -->
+  <section id="tata-cara" class="max-w-5xl mx-auto bg-white rounded-xl shadow-md mt-14 p-6 leading-relaxed">
+  <h2 class="text-2xl font-bold text-rose-500 mb-4 text-center">Tata Cara Membuat Website</h2>
+  <ol class="list-decimal pl-6 space-y-2 text-gray-700">
+    <li><b>Tentukan konsep website.</b>  
+      <!-- Pikirkan dulu apa yang ingin kamu buat — misalnya website pribadi, portofolio, blog, atau toko online.
+    </li> -->
+
+    <li>
+      <!-- <b>Siapkan alat kerja.</b>   -->
+      Gunakan aplikasi <code><b>Visual Studio Code</b></code> untuk menulis kode.
+    </li>
+
+    <li><b>Buat struktur dasar HTML.</b>  
+      Contoh sederhana:
+      <pre class="bg-gray-100 p-3 rounded-md text-sm overflow-x-auto">
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;WebsiteNina.&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Hai gaissss!&lt;/h1&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+      </pre>
+    </li>
+
+    <li><b>Tambahkan gaya menggunakan CSS.</b>  
+      agar tampilan web kamu jadi lebih menarik dengan warna, ukuran, dan tata letak.
+      <pre class="bg-gray-100 p-3 rounded-md text-sm overflow-x-auto">
+h1 {
+  color: blue;
+  text-align: center;
+}
+      </pre>
+    </li>
+
+    <li>Agar web nya lebih interaktid gunakan<b> JavaScript.</b>  
+      JavaScript bisa menambahkan aksi seperti tombol klik atau efek animasi.
+    </li>
+
+    <li><b>Gunakan Tailwind CSS untuk desain cepat.</b>  
+      dengan tailwind kamu bisa menulis desain langsung di HTML tanpa file CSS panjang.
+      <pre class="bg-gray-100 p-3 rounded-md text-sm overflow-x-auto">
+&lt;button class="bg-blue-500 text-white px-4 py-2 rounded"&gt;
+  Klik disini yaa
+&lt;/button&gt;
+      </pre>
+    </li>
+
+    <li><b>Lihat hasilnya di browser.</b>  
+      Jalankan file HTML-mu dengan fitur <code>Live Server</code> di VS Code supaya bisa langsung lihat perubahan.
+    </li>
+  </ol>
+</section>
+
+
+  <!-- 🔸 Kesan & pesan -->
+  <section id="kesan-pesan" class="max-w-5xl mx-auto bg-white rounded-xl shadow-md mt-14 p-6">
+    <h2 class="text-2xl font-bold text-rose-500 mb-3">Kesan & Pesan Belajar Pemrograman Web</h2>
+    <p><b>Kesan:</b>Menurut saya matkul pemweb ini agak rumit dan challenging jadi seruuuw :)  </p>
+    <p><b>Pesan:</b> Belajar buat website agak butuh kesabaran huhuuu. so tetep semangat belajar semuaaaa</p>
+  </section>
+
+  <!-- 🔸 Footer -->
+  <footer class="bg-rose-200 mt-16 py-6 border-t border-rose-400">
+    <div class="max-w-5xl mx-auto flex flex-col items-center gap-2">
+      <p class="font-semibold"><a class="text-rose-700">email : badzlinaatika25@gmail.com</a></p>
+      <p class="font-semibold"><a href="https://www.instagram.com/ninaatikas" target="_blank" class="text-rose-700 hover:underline">instagram : @ninaatikas</a></p>
+      <p class="text-sm text-gray-600 mt-2">© 2025 WebsiteNina.</p>
+    </div> 
+  </footer>
+
+  <script>
+    const motto = document.querySelector('.motto');
+    const text = motto.textContent;
+    motto.textContent = "";
+    let i = 0;
+    function typeEffect() {
+      if (i < text.length) {
+        motto.textContent += text.charAt(i);
+        i++;
+        setTimeout(typeEffect, 100);
+      }
+    }
+    setTimeout(typeEffect, 500);
+  </script>
+
+</body>
+</html>
